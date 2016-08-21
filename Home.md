@@ -1,3 +1,3 @@
 Welcome to the spin-systems.github.io wiki!
 
-- See: [[aims]]
+- See: [[Meta: Design: Planning]]
