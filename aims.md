@@ -1,0 +1,1 @@
+Background: [as for permut.co](https://github.com/lmmx/devnotes/wiki/update-permut.co) but with multiple dynamic systems [semantically enriched Wikis]
